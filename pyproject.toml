@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fitness-tracker"
+version = "1.0.0"
+description = "A local-first desktop workout and habit tracker"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+    "Pillow>=12.0",
+]
+
+[project.scripts]
+fitness-tracker = "Main2:main"
+
+[tool.setuptools]
+py-modules = ["Main2"]
